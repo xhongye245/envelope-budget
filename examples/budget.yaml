@@ -1,0 +1,8 @@
+currency: USD
+ledger: expenses.csv
+warning_threshold_pct: 85
+envelopes:
+  food: 500.0
+  transport: 150.0
+  utilities: 120.0
+  other: 200.0

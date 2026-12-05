@@ -1,0 +1,8 @@
+id,spent_date,category,amount,note,created_at
+1,2026-12-02,food,86.40,Weekly groceries,2026-12-02T18:00:00+00:00
+2,2026-12-03,transport,64.00,Monthly transit pass,2026-12-03T09:15:00+00:00
+3,2026-12-05,utilities,110.00,Electricity and water bill,2026-12-05T11:30:00+00:00
+4,2026-12-08,food,142.10,Supermarket restock,2026-12-08T19:10:00+00:00
+5,2026-12-10,other,235.00,Annual home router replacement,2026-12-10T14:20:00+00:00
+6,2026-12-12,food,58.50,Produce and pantry items,2026-12-12T17:45:00+00:00
+7,2026-12-14,transport,22.50,Regional rail ticket,2026-12-14T08:40:00+00:00

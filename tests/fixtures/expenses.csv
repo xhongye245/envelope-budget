@@ -1,0 +1,6 @@
+id,spent_date,category,amount,note,created_at
+1,2026-12-01,food,120.00,Groceries,2026-12-01T10:00:00+00:00
+2,2026-12-04,transport,45.00,Metro card,2026-12-04T12:00:00+00:00
+3,2026-12-06,utilities,108.00,Power bill,2026-12-06T14:00:00+00:00
+4,2026-12-09,other,230.00,Desk lamp and supplies,2026-12-09T15:00:00+00:00
+5,2026-11-28,food,99.00,Prior month groceries,2026-11-28T16:00:00+00:00

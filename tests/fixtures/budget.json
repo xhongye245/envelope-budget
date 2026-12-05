@@ -1,0 +1,10 @@
+{
+  "currency": "EUR",
+  "ledger": "ledger.db",
+  "warning_threshold_pct": 80,
+  "envelopes": {
+    "food": 400.0,
+    "transport": 100.0,
+    "other": 150.0
+  }
+}
